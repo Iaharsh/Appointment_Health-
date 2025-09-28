@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923598610973",
+    "project_id": "tap-to-heal",
+    "storage_bucket": "tap-to-heal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923598610973:android:2934e8b36bf8cf7b469cf4",
+        "android_client_info": {
+          "package_name": "com.example.taptoheal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDISvmTIByy1miqj1D58Nq3iB32W2ZnmxE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
